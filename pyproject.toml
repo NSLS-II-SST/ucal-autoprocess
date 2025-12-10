@@ -21,7 +21,6 @@ dependencies = [
     "matplotlib", 
     "h5py",
     "tiled",
-    "mass @ git+https://github.com/usnistgov/mass.git@v0.8.5",
     "databroker"
 ]
 
